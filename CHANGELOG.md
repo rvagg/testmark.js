@@ -1,3 +1,10 @@
+## [1.0.36](https://github.com/rvagg/testmark.js/compare/v1.0.35...v1.0.36) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#63](https://github.com/rvagg/testmark.js/issues/63)) ([5f504f9](https://github.com/rvagg/testmark.js/commit/5f504f9570ee130a4ff7a0bd195c2c283d77919d))
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#61](https://github.com/rvagg/testmark.js/issues/61)) ([854ceaf](https://github.com/rvagg/testmark.js/commit/854ceaf14b8773aea46f9234d91f2d92e1ce9271))
+
 ## [1.0.35](https://github.com/rvagg/testmark.js/compare/v1.0.34...v1.0.35) (2026-11-03)
 
 ### Trivial Changes
